@@ -1,4 +1,10 @@
+
 venv/
+.venv/
 dataset/
 __pycache__/
-*.pyc
+*.py[cod]
+.env
+.env.*
+data/
+*.log
